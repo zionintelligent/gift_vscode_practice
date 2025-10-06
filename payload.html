@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Recon Payload Lab</title>
+  <style>
+    body {
+      background-color: #0f0f0f;
+      color: #00ff99;
+      font-family: monospace;
+      padding: 20px;
+    }
+    input, button {
+      background-color: #1a1a1a;
+      color: #00ff99;
+      border: 1px solid #00ff99;
+      padding: 10px;
+      margin-top: 10px;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Recon Payload Lab</h1>
+  <input type="text" id="username" placeholder="Enter your name">
+  <button onclick="runRecon()">Run Recon</button>
+
+  <pre id="output"></pre>
+
+  <script>
+    function runRecon() {
+      const username = document.getElementById("username").value;
+      const userAgent = navigator.userAgent;
+      const platform = navigator.platform;
+      const language = navigator.language;
+      const screenSize = `${screen.width}x${screen.height}`;
+
+      const reconData = `
+        Username: ${username}
+        Browser: ${userAgent}
+        Platform: ${platform}
+        Language: ${language}
+        Screen Size: ${screenSize}
+      `;
+
+      document.getElementById("output").textContent = reconData;
+      console.log("Recon Data:", reconData);
+    }
+  </script>
+
+</body>
+</html>

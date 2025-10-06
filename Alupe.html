@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Alupe Institution</title>
+    <style media="print">
+  body {
+    background-color: white;
+    color: black;
+  }
+  button {
+    display: none; /* Hide button in print view */
+  }
+</style>
+
+    <style>
+     body {
+        background-color: aliceblue;
+        color: black;
+        font-family:  monospace;
+        padding: 20px;
+     }   
+     img.logo {
+        display:block;
+        margin: auto;
+        width: 120px;
+        border-radius: 60%;
+        box-shadow: 0 0 20px chocolate;
+        transition: transform 0.3s ease;
+     }
+     img.logo:hover {
+        transform: scale(1.1);
+     }
+     table {
+        width:100%;
+        border-collapse:collapse;
+        margin-top: 20px;
+        
+     }
+     th, td {
+        border: 1px solid #00ff99;
+        padding: 10px;
+        text-align: left;
+     }
+     button {
+  background-color: rgb(53, 209, 21);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-family: monospace;
+  cursor: pointer;
+  box-shadow: 0 0 10px chocolate;
+  transition: transform 0.2s ease;
+}
+button:hover {
+  transform: scale(1.05);
+}
+
+    </style>
+</head>
+<body>
+    
+    <img src="alupe.png" alt="Alupe Logo" class="logo">
+    <h1 style="text-align:center;"></h1>Alupe news letter</h1>
+  <table>
+    <thead>
+        <tr>
+            <th>School</th>
+            <th>course</th>
+            <th>Requirements</th>
+        </tr>
+    </thead>      
+    <tbody>
+     <tr>
+        <td>SCHOOL OF SCIENCE AND TECHNOLOGY</td>
+        <td>
+           <ul> 
+            <li> COMPUTER SCIENCE </li>
+            <li> INFORMATION AND TECHNOLOGY </li>
+            <li> NURSING</li>
+            <li> INFORMATION, COMMUNICATION AND TECHNOLOGY </li>
+           </ul> 
+        </td>
+        <td>All are first year's student undertaking school of science and technology are required to have the following:
+            <li> Labaratory coat</li> 
+            <li> Laptop</li>
+            <li> calculators</li>
+            <li> sufficient pocket money</li>
+        </td>
+     </tr>
+     <tr>
+        <td>SCHOOL OF ARTS</td>
+        <td><li> EDUCATION ARTS</li>
+            <li> ONLY THAT</li>
+        </td>
+        <td>
+        SHOULD HAVE:
+        <li> pencils</li>
+        <li> biros</li>
+        <li> rulers</li>
+        </td>
+     </tr>   
+    </tbody>
+   <button onclick="window.print()">Download Newsletter</button> 
+</body>
+</html>        

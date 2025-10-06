@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gift's Recon Dashboard</title>
+  <style>
+    body {
+      background-color: #fdfdfd;
+      color: #8d4976;
+      font-family: monospace;
+      padding: 20px;
+    }
+    img.logo {
+  display: block;
+  margin: 0 auto;
+  width: 120px;
+  border-radius: 50%;
+  box-shadow: 0 0 20px #00ff99;
+  transition: transform 0.3s ease;
+}
+img.logo:hover {
+  transform: scale(1.1);
+}
+
+ table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  box-shadow: 0 0 10px #00ff99;
+}
+th, td {
+  border: 1px solid #00ff99;
+  padding: 10px;
+  text-align: left;
+  transition: background-color 0.3s ease;
+}
+tr:hover {
+  background-color: #eefc2d;
+}
+ 
+    
+    th, td {
+      border: 1px solid #00ff99;
+      padding: 10px;
+      text-align: left;
+    }
+    input[type="text"], input[type="email"] {
+      width: 100%;
+      padding: 8px;
+      margin-top: 10px;
+      background-color: #fdfbfb;
+      border: 1px solid #00ff99;
+      color: #00ff99;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 🔥 Logo Section -->
+  <img src="images.webp" alt="Gift's Logo" class="logo">
+  <h1 style="text-align:center;">Gift's Recon Dashboard</h1>
+
+  <!-- 🧾 Input Section -->
+  <form>
+    <label for="name">Name:</label>
+    <input type="text" id="name" placeholder="Enter your name">
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" placeholder="Enter your email">
+    <button type="submit">Submit</button>
+    <form action="https://formspree.io/f/yourFormID" method="POST">
+  <input type="email" name="email" />
+  <button type="submit">Send</button>
+</form>
+
+  </form>
+
+  <!-- 📊 Table Section -->
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Status</th>
+        <th>Deadline</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Reset VirtualBox</td>
+        <td>✅ Done</td>
+        <td>Sept 25</td>
+      </tr>
+      <tr>
+        <td>Earn Ksh 500 Online</td>
+        <td>🕒 In Progress</td>
+        <td>Oct 1</td>
+      </tr>
+      <tr>
+        <td>HELB Alert Script</td>
+        <td>⚠️ Pending</td>
+        <td>Oct 5</td>
+      </tr>
+    </tbody>
+  </table>
+ <script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const nameInput = document.getElementById("name");
+    const emailInput = document.getElementById("email");
+
+    nameInput.addEventListener("input", () => {
+      console.log("Name:", nameInput.value);
+    });
+
+    emailInput.addEventListener("input", () => {
+      console.log("Email:", emailInput.value);
+    });
+  });
+ </script>
+ <script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const form = document.querySelector("form");
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault(); // Prevent page reload
+
+      const name = document.getElementById("name").value;
+      const email = document.getElementById("email").value;
+
+      // You can log, alert, or send this data somewhere
+      console.log("Form submitted!");
+      console.log("Name:", name);
+      console.log("Email:", email);
+
+      alert(`Submission received:\nName: ${name}\nEmail: ${email}`);
+    });
+  });
+</script>
+
+</body>
+</html>
